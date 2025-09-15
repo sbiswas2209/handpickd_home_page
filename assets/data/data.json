@@ -1,0 +1,111 @@
+[
+  {
+    "sku": "BR-Beetroot-1",
+    "name": "Banana Robusta",
+    "price": 20.0,
+    "unit": "500g",
+    "img_asset": "beetroot.png",
+    "discount": null,
+    "is_fresh": true,
+    "has_been_ordered": false,
+    "tags": [
+      "JUST ARRIVED"
+    ],
+    "varieties": null
+  },
+  {
+    "sku": "BR-Tomato-1",
+    "name": "Banana Robusta",
+    "price": 22.0,
+    "unit": "500g",
+    "img_asset": "tomato.png",
+    "discount": 20.0,
+    "is_fresh": true,
+    "has_been_ordered": false,
+    "tags": [
+      "JUST ARRIVED",
+      "%"
+    ],
+    "varieties": null
+  },
+  {
+    "sku": "BR-Beetroot-2",
+    "name": "Banana Robusta",
+    "price": 1600.0,
+    "unit": "1500g",
+    "img_asset": "beetroot.png",
+    "discount": 1400.0,
+    "is_fresh": false,
+    "has_been_ordered": true,
+    "tags": [
+      "JUST ARRIVED"
+    ],
+    "varieties": null
+  },
+  {
+    "sku": "WM-Mango-1",
+    "name": "Watermelons",
+    "price": 220.0,
+    "unit": "500gm",
+    "img_asset": "mango.png",
+    "discount": 350.0,
+    "is_fresh": false,
+    "has_been_ordered": false,
+    "tags": [
+      "NAVRATRI SPECIAL",
+      "%"
+    ],
+    "varieties": 9
+  },
+  {
+    "sku": "BR-Beetroot-3",
+    "name": "Banana Robusta",
+    "price": 22.0,
+    "unit": "500g",
+    "img_asset": "beetroot.png",
+    "discount": 25.0,
+    "is_fresh": true,
+    "has_been_ordered": false,
+    "tags": [
+      "SUPER DEALS",
+      "%"
+    ],
+    "varieties": null
+  },
+  {
+    "sku": "BR-Beetroot-4",
+    "name": "Banana Robusta",
+    "price": 20.0,
+    "unit": "500g",
+    "img_asset": "beetroot.png",
+    "discount": null,
+    "is_fresh": false,
+    "has_been_ordered": false,
+    "tags": [],
+    "varieties": null
+  },
+  {
+    "sku": "BR-Banana-1",
+    "name": "Banana Robusta",
+    "price": 20.0,
+    "unit": "500g",
+    "img_asset": "banana.png",
+    "discount": null,
+    "is_fresh": false,
+    "has_been_ordered": false,
+    "tags": [],
+    "varieties": null
+  },
+  {
+    "sku": "BR-Tomato-2",
+    "name": "Banana Robusta",
+    "price": 20.0,
+    "unit": "500g",
+    "img_asset": "tomato.png",
+    "discount": null,
+    "is_fresh": false,
+    "has_been_ordered": false,
+    "tags": [],
+    "varieties": null
+  }
+]
